@@ -13,5 +13,3 @@
 - [Repository Root](https://github.com/imMohammedSahil/Brainiac)
 - [Live Application](https://brainiac-care.vercel.app)
 - [Issue Tracker](https://github.com/imMohammedSahil/Brainiac/issues)
-
-<br/>
